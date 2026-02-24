@@ -58,6 +58,7 @@
 .navbar .search-home .home:hover{
     /* box-shadow: 1px 1px 6px white; */
     transform:scale(1.1);
+    cursor : pointer;
 }
 .navbar .search-home .home i{
     font-size: 1.3rem;
@@ -75,6 +76,7 @@
 .navbar .search-home .search:hover{
     /* box-shadow: 1px 1px 4px white; */
     transform: scale(0.98);
+    cursor : pointer;
 }
 .navbar .search-home .search i{
     font-size: 1.5rem;
@@ -112,6 +114,7 @@
 }
 .navbar .account button:hover{
     transform: scale(1.1);
+    cursor : pointer;
 }
 .navbar .account button{
     height:70%;
@@ -161,6 +164,7 @@
 }
 .navbar .account .notification:hover{
     transform: scale(1.04);
+    cursor : pointer;
     /* box-shadow: 1px 1px 6px white; */
 }
 .navbar .account .notification i{
@@ -245,7 +249,7 @@
 }
 .sidebar .upper .add:hover{
     transform: scale(1.1);
-    
+    cursor : pointer;
 }
 .sidebar .upper .add button i{
     padding:0.5rem 0.5rem 0.5rem 0rem;
@@ -296,6 +300,7 @@
 .lower .first-lower .button:hover{
     transform: scale(1.05);
     padding-left:0.3rem;
+    cursor : pointer;
 }
 
 
@@ -451,6 +456,7 @@ input[type="radio"]{
 }
 .recent-play .s2:hover{
     background-color:#595959 ;
+    cursor : pointer;
 }
 .music-suggest .heading{
     display: flex;
@@ -494,36 +500,42 @@ input[type="radio"]{
     border-radius: 0.4rem;
     background-image: url(./asset/card1img.jpeg);
     background-size: cover;
+    cursor : pointer;
 }
 .photo2{
     height:80%;
     border-radius: 0.4rem;
     background-image: url(./asset/card2img.jpeg);
     background-size: cover;
+    cursor : pointer;
 }
 .photo3{
     height:80%;
     border-radius: 0.4rem;
     background-image: url(./asset/card3img.jpeg);
     background-size: cover;
+    cursor : pointer;
 }
 .photo4{
     height:80%;
     border-radius: 0.4rem;
     background-image: url(./asset/card4img.jpeg);
     background-size: cover;
+    cursor : pointer;
 }
 .photo5{
     height:80%;
     border-radius: 0.4rem;
     background-image: url(./asset/card5img.jpeg);
     background-size: cover;
+    cursor : pointer;
 }
 .photo6{
     height:80%;
     border-radius: 0.4rem;
     background-image: url(./asset/card6img.jpeg);
     background-size: cover;
+    cursor : pointer;
 }
 
 .photo7{
@@ -531,48 +543,56 @@ input[type="radio"]{
     border-radius: 0.4rem;
     background-image: url(./asset/p1.png);
     background-size: cover;
+    cursor : pointer;
 }
 .photo8{
     height:80%;
     border-radius: 0.4rem;
     background-image: url(./asset/p2.png);
     background-size: cover;
+    cursor : pointer;
 }
 .photo9{
     height:80%;
     border-radius: 0.4rem;
     background-image: url(./asset/p3.png);
     background-size: cover;
+    cursor : pointer;
 }
 .photo10{
     height:80%;
     border-radius: 0.4rem;
     background-image: url(./asset/p4.png);
     background-size: cover;
+    cursor : pointer;
 }
 .photo11{
     height:80%;
     border-radius: 0.4rem;
     background-image: url(./asset/p5.png);
     background-size: cover;
+    cursor : pointer;
 }
 .photo12{
     height:80%;
     border-radius: 0.4rem;
     background-image: url(./asset/p6.png);
     background-size: cover;
+    cursor : pointer;
 }
 .photo13{
     height:80%;
     border-radius: 0.4rem;
     background-image: url(./asset/recent1.png);
     background-size: cover;
+    cursor : pointer;
 }
 .photo14{
     height:80%;
     border-radius: 0.4rem;
     background-image: url(./asset/recent2.png);
     background-size: cover;
+    cursor : pointer;
 }
 
 .item .des{
@@ -603,7 +623,7 @@ input[type="radio"]{
 }
 
 .item:hover{
-    
+    cursor : pointer;
     background-color: #343434;
 }
 
@@ -644,6 +664,7 @@ input[type="radio"]{
 }
 .music .current .photo:hover{
     transform: scale(1.05);
+    cursor : pointer;
 }
 .music .current .title{
     height:60%;
@@ -828,4 +849,5 @@ input[type="radio"]{
 
 .l1:hover{
     transform: scale(1.5);
+    cursor : pointer;
 }
