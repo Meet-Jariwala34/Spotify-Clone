@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spotify - Web Player : Music for Everyone</title>
+    <link rel="stylesheet" href="style.css"> 
+    <link rel="icon" href="./asset/logo.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+</head>
+<body>
+    <div class="all">
+        <div class="navbar">
+            <div class="logo">
+                <i class="fa-brands fa-spotify"></i>
+            </div>
+            <div class="search-home">
+                <div class="home"><i class="fa-solid fa-house"></i></div>
+                <div class="search">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    <input type="text" placeholder="What do you want to play?" class="s">
+                    <div class="right"><i class="fa-solid fa-inbox"></i></div>
+                </div>
+            </div>
+            <div class="account">
+                <button class="badge">Explore Premium</button>
+                <button class="download"><i class="fa-regular fa-circle-down"></i>Install App</button>
+                <div class="notification"><i class="fa-regular fa-bell"></i></div>
+                <div class="friends"><i class="fa-solid fa-users-line"></i></div>
+                <div class="acc">M</div>
+            </div>
+        </div>
+        <div class="middle">
+            <div class="sidebar">
+                <div class="upper">
+                    <div class="yourlib">
+                        <i class="fa-solid fa-chevron-left"></i>
+                        <button>
+                            <h2>Your Library</h2>
+                        </button>
+                    </div>
+                    <div class="add">
+                        <button>
+                            <i class="fa-solid fa-plus"></i>
+                            <h3>Create</h3>
+                        </button>
+                    </div>
+                </div>
+                <div class="lower">
+                    <div class="first-lower">
+                        <div class="title">Create your first playlist</div>
+                        <div class="des"><p>It's easy, we'll help you</p></div>
+                        <div class="button"><button>Create playlist</button></div>
+                    </div>
+                    <div class="first-lower">
+                        <div class="title">Let's find some podcasts to follow</div>
+                        <div class="des"><p>We'll keep you updating for new episodes</p></div>
+                        <div class="button"><button>Browse podcasts</button></div>
+                    </div>
+                </div>
+            </div>
+            <div class="main-content">
+                <input type="radio" id="all" name="3">
+                <input type="radio" id="music" name="3">
+                <input type="radio" id="podcasts" name="3">
+                <div class="top">
+                    <label for="all"><button id="all">All</button></label>
+                    <label for="music"><button >Music</button></label>
+                    <label for="podcasts"><button >Podcasts</button></label>
+                    
+                </div>
+                <div class="recent-play">
+                    <div class="s1">
+                        <div class="photo"><img src="./asset/recent1.png"></div>
+                        <div class="title">All Out 10s Hindi</div>
+                        <div class="play-icon"><i class="fa-solid fa-circle-play"></i></div>
+                    </div>
+                    <div class="s2">
+                        <div class="photo"><img src="./asset/recent2.png"></div>
+                        <div class="title">All Out 10s Hindi</div>
+                        <div class="play-icon"><i class="fa-solid fa-circle-play"></i></div>
+                    </div>
+                </div>
+                <div class="music-suggest">
+                    <div class="heading">
+                        <div class="main">Editor's Pick</div>
+                        <div class="show-all">Show all </div>
+                    </div>
+                    <div class="scroll-container">
+                        <div class="item">
+                            <div class="photo1"></div>
+                            <div class="play-icon"></div>
+                            <div class="des">Your daily update of the most played...</div>
+                        </div>
+                        <div class="item">
+                            <div class="photo2"></div>
+                            <div class="play-icon"></div>
+                            <div class="des">Your daily update of the most played...</div>
+                        </div>
+                        <div class="item">
+                            <div class="photo3"></div>
+                            <div class="play-icon"></div>
+                            <div class="des">Your daily update of the most played...</div>
+                        </div>
+                        <div class="item">
+                            <div class="photo4"></div>
+                            <div class="play-icon"></div>
+                            <div class="des">Your daily update of the most played...</div>
+                        </div>
+                        <div class="item">
+                            <div class="photo5"></div>
+                            <div class="play-icon"></div>
+                            <div class="des">Your daily update of the most played...</div>
+                        </div>
+                        <div class="item">
+                            <div class="photo6"></div>
+                            <div class="play-icon"></div>
+                            <div class="des">Your daily update of the most played...</div>
+                        </div>
+                        <div class="item">
+                            <div class="photo7"></div>
+                            <div class="play-icon"></div>
+                            <div class="des">Your daily update of the most played...</div>
+                        </div>
+                        <!-- Add more items as needed -->
+                    </div>
+                    <div class="heading">
+                        <div class="main">Top songs</div>
+                        <div class="show-all">Show all </div>
+                    </div>
+                    <div class="scroll-container">
+                        <div class="item">
+                            <div class="photo8"></div>
+                            <div class="play-icon"></div>
+                            <div class="des">Your daily update of the most played...</div>
+                        </div>
+                        <div class="item">
+                            <div class="photo9"></div>
+                            <div class="play-icon"></div>
+                            <div class="des">Your daily update of the most played...</div>
+                        </div>
+                        <div class="item">
+                            <div class="photo10"></div>
+                            <div class="play-icon"></div>
+                            <div class="des">Your daily update of the most played...</div>
+                        </div>
+                        <div class="item">
+                            <div class="photo11"></div>
+                            <div class="play-icon"></div>
+                            <div class="des">Your daily update of the most played...</div>
+                        </div>
+                        <div class="item">
+                            <div class="photo12"></div>
+                            <div class="play-icon"></div>
+                            <div class="des">Your daily update of the most played...</div>
+                        </div>
+                        <div class="item">
+                            <div class="photo13"></div>
+                            <div class="play-icon"></div>
+                            <div class="des">Your daily update of the most played...</div>
+                        </div>
+                        <div class="item">
+                            <div class="photo14"></div>
+                            <div class="play-icon"></div>
+                            <div class="des">Your daily update of the most played...</div>
+                        </div>
+                        <!-- Add more items as needed -->
+                    </div>
+                    <div class="heading">
+                        <div class="main">Most Trending</div>
+                        <div class="show-all">Show all </div>
+                    </div>
+                    <div class="scroll-container">
+                        <div class="item">
+                            <div class="photo6"></div>
+                            <div class="play-icon"></div>
+                            <div class="des">Your daily update of the most played...</div>
+                        </div>
+                        <div class="item">
+                            <div class="photo7"></div>
+                            <div class="play-icon"></div>
+                            <div class="des">Your daily update of the most played...</div>
+                        </div>
+                        <div class="item">
+                            <div class="photo14"></div>
+                            <div class="play-icon"></div>
+                            <div class="des">Your daily update of the most played...</div>
+                        </div>
+                        <div class="item">
+                            <div class="photo12"></div>
+                            <div class="play-icon"></div>
+                            <div class="des">Your daily update of the most played...</div>
+                        </div>
+                        <div class="item">
+                            <div class="photo13"></div>
+                            <div class="play-icon"></div>
+                            <div class="des">Your daily update of the most played...</div>
+                        </div>
+                        <div class="item">
+                            <div class="photo11"></div>
+                            <div class="play-icon"></div>
+                            <div class="des">Your daily update of the most played...</div>
+                        </div>
+                        <div class="item">
+                            <div class="photo7"></div>
+                            <div class="play-icon"></div>
+                            <div class="des">Your daily update of the most played...</div>
+                        </div>
+                        <!-- Add more items as needed -->
+                    </div>
+                    <div class="heading">
+                        <div class="main">Romantic Vibe</div>
+                        <div class="show-all">Show all </div>
+                    </div>
+                    <div class="scroll-container">
+                        <div class="item">
+                            <div class="photo1"></div>
+                            <div class="play-icon"></div>
+                            <div class="des">Your daily update of the most played...</div>
+                        </div>
+                        <div class="item">
+                            <div class="photo2"></div>
+                            <div class="play-icon"></div>
+                            <div class="des">Your daily update of the most played...</div>
+                        </div>
+                        <div class="item">
+                            <div class="photo3"></div>
+                            <div class="play-icon"></div>
+                            <div class="des">Your daily update of the most played...</div>
+                        </div>
+                        <div class="item">
+                            <div class="photo4"></div>
+                            <div class="play-icon"></div>
+                            <div class="des">Your daily update of the most played...</div>
+                        </div>
+                        <div class="item">
+                            <div class="photo5"></div>
+                            <div class="play-icon"></div>
+                            <div class="des">Your daily update of the most played...</div>
+                        </div>
+                        <div class="item">
+                            <div class="photo6"></div>
+                            <div class="play-icon"></div>
+                            <div class="des">Your daily update of the most played...</div>
+                        </div>
+                        <div class="item">
+                            <div class="photo7"></div>
+                            <div class="play-icon"></div>
+                            <div class="des">Your daily update of the most played...</div>
+                        </div>
+                        <!-- Add more items as needed -->
+                    </div>
+                    <div class="heading">
+                        <div class="main">Charts</div>
+                        <div class="show-all">Show all </div>
+                    </div>
+                    <div class="scroll-container">
+                        <div class="item">
+                            <div class="photo8"></div>
+                            <div class="play-icon"></div>
+                            <div class="des">Your daily update of the most played...</div>
+                        </div>
+                        <div class="item">
+                            <div class="photo9"></div>
+                            <div class="play-icon"></div>
+                            <div class="des">Your daily update of the most played...</div>
+                        </div>
+                        <div class="item">
+                            <div class="photo10"></div>
+                            <div class="play-icon"></div>
+                            <div class="des">Your daily update of the most played...</div>
+                        </div>
+                        <div class="item">
+                            <div class="photo11"></div>
+                            <div class="play-icon"></div>
+                            <div class="des">Your daily update of the most played...</div>
+                        </div>
+                        <div class="item">
+                            <div class="photo12"></div>
+                            <div class="play-icon"></div>
+                            <div class="des">Your daily update of the most played...</div>
+                        </div>
+                        <div class="item">
+                            <div class="photo13"></div>
+                            <div class="play-icon"></div>
+                            <div class="des">Your daily update of the most played...</div>
+                        </div>
+                        <div class="item">
+                            <div class="photo14"></div>
+                            <div class="play-icon"></div>
+                            <div class="des">Your daily update of the most played...</div>
+                        </div>
+                        <!-- Add more items as needed -->
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="music">
+            <div class="current">
+                <div class="photo"></div>
+                <div class="title">
+                    <div class="main">Saccha Wala Pyar</div>
+                    <div class="abhout-song">Saaj Bhatt, Sanjeev Chaturvedi</div>
+                </div>
+                <div class="add-icon"><i class="fa-solid fa-plus"></i></div>
+            </div>
+            <div class="controls">
+                <div class="upper">
+                    <div class="left">
+                        <div class="i1"><img src="./asset/player_icon1.png"></div>
+                        <div class="i2"><img src="./asset/player_icon2.png"></div>
+                    </div>
+                    <div class="play">
+                        <div class="play-icon"><img src="./asset/play_musicbar.png"></div>
+                    </div>
+                    <div class="right">
+                        <div class="i3"><img src="./asset/player_icon4.png"></div>
+                        <div class="i3"><img src="./asset/player_icon5.png"></div>
+                    </div>
+                </div>
+                <div class="down">
+                    <span class="start">0:00</span>
+                    
+                        <input type="range" min="0" max="100" step="1" class="progress-bar"/>
+                    
+                    <span class="end">3:33</span>
+                </div>
+            </div>
+            <div class="setting">
+                
+                    <div class="l1"><img src="./asset/controls_icon1.png"></div>
+                    <div class="l1"><img src="./asset/controld_icon2.png"></div>
+                    <div class="l1"><img src="./asset/controls_icon3.png"></div>
+                    <div class="l1"><img src="./asset/controls_icon4.png"></div>
+                    <div class="l2">
+                        <img src="./asset/controls_icon5.png">
+                        <input type="range" min="0" max="100" step="1" class="progress-bar">
+                    </div>
+                    <div class="l1"><img src="./asset/album_icon1.png"></div>
+                    
+                
+            </div>
+        </div>
+    </div>
+</body>
+</html>
